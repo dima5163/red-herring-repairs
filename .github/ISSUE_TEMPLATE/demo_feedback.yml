@@ -1,0 +1,64 @@
+name: Demo feedback
+description: You played the free demo - tell us how it went. Every answer is optional.
+title: "Demo feedback"
+labels: ["demo feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for playing! Short answers are perfect. What you write here is **public** - please do not post personal information.
+  - type: dropdown
+    id: progress
+    attributes:
+      label: How far did you get?
+      options:
+        - The game did not start
+        - The first machine or two
+        - About half of the night (3-5 machines)
+        - Most of the night (6-8 machines)
+        - I finished the demo
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: What did you play on?
+      placeholder: "e.g. Windows laptop, Chrome / iPhone 13, Safari / Android tablet, Firefox"
+    validations:
+      required: false
+  - type: textarea
+    id: liked
+    attributes:
+      label: What did you enjoy?
+    validations:
+      required: false
+  - type: textarea
+    id: confused
+    attributes:
+      label: Where were you stuck, confused or bored?
+      description: The moment you stopped knowing what to do is the most useful thing you can tell us.
+    validations:
+      required: false
+  - type: textarea
+    id: broken
+    attributes:
+      label: Did anything break or look wrong?
+      description: What you did and what happened. A screenshot helps.
+    validations:
+      required: false
+  - type: dropdown
+    id: more
+    attributes:
+      label: Would you play the full game?
+      options:
+        - "Yes"
+        - Maybe
+        - "No"
+    validations:
+      required: false
+  - type: textarea
+    id: other
+    attributes:
+      label: Anything else?
+    validations:
+      required: false

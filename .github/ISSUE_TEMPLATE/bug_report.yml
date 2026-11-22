@@ -1,0 +1,28 @@
+name: Bug report
+description: Something does not work - the game does not start, a crash, a button that does nothing, missing sound or text.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: What you write here is **public** - please do not post personal information.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser (or store version)
+      placeholder: "e.g. MacBook Air, Safari 18 / Galaxy S22, Chrome / Steam on Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language the game was set to
+      placeholder: English
+    validations:
+      required: false
