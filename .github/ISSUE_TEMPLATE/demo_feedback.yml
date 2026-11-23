@@ -26,6 +26,39 @@ body:
       placeholder: "e.g. Windows laptop, Chrome / iPhone 13, Safari / Android tablet, Firefox"
     validations:
       required: false
+  - type: dropdown
+    id: first_fault
+    attributes:
+      label: Did you find the cause of the first fault yourself?
+      options:
+        - Yes, on my own
+        - Yes, with the hints
+        - "No"
+        - I did not get that far
+    validations:
+      required: false
+  - type: dropdown
+    id: scope
+    attributes:
+      label: The oscilloscope (the screen that shows the signal) was...
+      options:
+        - Easy to use
+        - Hard at first, fine later
+        - Confusing all the way
+        - I did not use it
+    validations:
+      required: false
+  - type: dropdown
+    id: sound
+    attributes:
+      label: Did the sound cut out, crackle or stutter?
+      options:
+        - "No"
+        - Sometimes
+        - Often
+        - I played without sound
+    validations:
+      required: false
   - type: textarea
     id: liked
     attributes:

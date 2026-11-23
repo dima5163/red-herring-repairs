@@ -116,6 +116,25 @@ body {
 })();
 </script>
 <style>html, body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; overscroll-behavior: none; }</style>
+<style>
+#rhr-fb { position: fixed; left: 8px; bottom: 8px; z-index: 10; font: 600 15px/1.25 -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #ece4d8; background: rgba(20, 17, 15, 0.72); border: 1px solid rgba(255, 122, 107, 0.55); border-radius: 16px; padding: 6px 12px; text-decoration: none; opacity: 0.75; }
+#rhr-fb:hover, #rhr-fb:focus { opacity: 1; }
+#rhr-fb.rhr-end { left: 50%; bottom: auto; top: 16px; transform: translateX(-50%); font-size: 18px; padding: 12px 20px; opacity: 1; background: rgba(20, 17, 15, 0.92); border-color: #ff7a6b; max-width: calc(100vw - 48px); text-align: center; }
+</style>
+<script>
+// RHR-PLAYERS-001: a quiet link to the site's feedback page (new tab, the game keeps running), and a thank-you
+// when the demo ends (the game calls window.rhrDemoEnd). Nothing is sent anywhere by this code.
+document.addEventListener('DOMContentLoaded', function () {
+  var a = document.createElement('a');
+  a.id = 'rhr-fb'; a.href = '../feedback.html'; a.target = '_blank'; a.rel = 'noopener';
+  a.textContent = 'Feedback';
+  document.body.appendChild(a);
+  window.rhrDemoEnd = function () {
+    a.textContent = 'Thanks for playing! Tell us what you think — 2 minutes →';
+    a.className = 'rhr-end';
+  };
+});
+</script>
 
 	</head>
 	<body>
@@ -135,7 +154,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10981180,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10981388,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
